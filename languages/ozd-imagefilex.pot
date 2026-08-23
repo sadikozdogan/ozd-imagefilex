@@ -1,0 +1,613 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Sadık Özdoğan
+# This file is distributed under the same license as the OZD ImageFileX package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: OZD ImageFileX 1.0.0\n"
+"Report-Msgid-Bugs-To: https://www.imagefilex.com/sayfa.php?sayfa=iletisim\n"
+"POT-Creation-Date: 2026-08-05 13:55+0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Plugin description.
+msgid "Image conversion, resizing, social media, and text-to-image tools for the WordPress Media Library."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:95
+#: includes/class-ozdemag-imagefilex-plugin.php:96
+#: includes/class-ozdemag-imagefilex-plugin.php:188
+msgid "OZD ImageFileX"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:130
+msgid "Choose images"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:131
+msgid "Use selected images"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:132
+#, php-format
+msgid "%d image selected."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:133
+msgid "Processing images…"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:134
+msgid "Creating image…"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:135
+msgid "The operation could not be completed."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:136
+msgid "The image could not be created."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:137
+msgid "Edit media item"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:138
+msgid "Download file"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:139
+msgid "Download ZIP file"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:140
+msgid "Error:"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:146
+msgid "Open tools"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:154
+#: includes/class-ozdemag-imagefilex-plugin.php:199
+#: includes/class-ozdemag-imagefilex-plugin.php:361
+msgid "Documentation"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:155
+#: includes/class-ozdemag-imagefilex-plugin.php:200
+#: includes/class-ozdemag-imagefilex-plugin.php:370
+msgid "Support"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:157
+#: includes/class-ozdemag-imagefilex-plugin.php:203
+msgid "Settings"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:167
+msgid "Convert with OZD ImageFileX"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:175
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:189
+msgid "Use ImageFileX image tools with the WordPress Media Library."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:191
+msgid "OZD ImageFileX tools"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:194
+msgid "Convert Images"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:195
+msgid "Social Media"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:196
+msgid "Text to Image"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:197
+#: includes/class-ozdemag-imagefilex-plugin.php:339
+msgid "System Status"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:198
+msgid "Help"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:241
+msgid "Prepare for social media"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:241
+msgid "Convert images"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:244
+msgid "Image source"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:245
+msgid "Select from Media Library"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:246
+msgid "Upload from computer"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:250
+msgid "Open Media Library"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:252
+msgid "1 image selected from the Media Library."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:252
+msgid "No image selected yet."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:256
+msgid "Images"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:258
+msgid "Up to 30 images per request; maximum 20 MB per file."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:262
+msgid "Preset size"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:264
+msgid "Instagram post — 1080×1080"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:265
+msgid "Instagram story/Reels — 1080×1920"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:266
+msgid "Instagram portrait post — 1080×1350"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:267
+msgid "Facebook post — 1200×630"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:268
+msgid "Facebook cover — 820×312"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:269
+msgid "Facebook event cover — 1200×628"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:270
+msgid "LinkedIn square post — 1200×1200"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:271
+msgid "LinkedIn post — 1200×627"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:272
+msgid "LinkedIn profile banner — 1584×396"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:277
+#: includes/class-ozdemag-imagefilex-plugin.php:310
+msgid "Output format"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:278
+#: includes/class-ozdemag-imagefilex-plugin.php:298
+msgid "Width"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:279
+#: includes/class-ozdemag-imagefilex-plugin.php:299
+msgid "Height"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:280
+msgid "Quality"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:281
+msgid "Resize method"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:281
+msgid "Scale while preserving aspect ratio"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:281
+msgid "Crop to target dimensions"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:282
+#: includes/class-ozdemag-imagefilex-plugin.php:311
+msgid "Result action"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:282
+#: includes/class-ozdemag-imagefilex-plugin.php:311
+msgid "Save to Media Library"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:282
+#: includes/class-ozdemag-imagefilex-plugin.php:311
+msgid "Download to computer"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:282
+#: includes/class-ozdemag-imagefilex-plugin.php:311
+msgid "Save and download"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:284
+msgid "Start conversion"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:294
+msgid "Create image from text"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:296
+msgid "Text to display in the image"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:300
+msgid "Font family"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:301
+msgid "Font weight"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:301
+msgid "Regular"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:301
+msgid "Bold"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:302
+msgid "Font size"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:303
+msgid "Padding"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:304
+msgid "Line height (%)"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:305
+msgid "Output quality"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:306
+msgid "Horizontal alignment"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:306
+msgid "Left"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:306
+#: includes/class-ozdemag-imagefilex-plugin.php:307
+msgid "Center"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:306
+msgid "Right"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:307
+msgid "Vertical alignment"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:307
+msgid "Top"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:307
+msgid "Bottom"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:308
+msgid "Background color"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:309
+msgid "Text color"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:313
+msgid "Create image"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:336
+msgid "Text-to-image engine"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:339
+msgid "Feature"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:339
+msgid "Status"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:340
+msgid "Available"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:340
+msgid "Unavailable"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:352
+msgid "OZD ImageFileX Help"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:354
+msgid ""
+"Select images from the Media Library or upload files from your computer."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:355
+msgid "Choose the output format, quality, and width and height when needed."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:356
+msgid ""
+"Choose whether to preserve the aspect ratio or crop to the target dimensions."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:357
+msgid "Save the result to the Media Library, download it, or do both."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:359
+msgid "Open the ImageFileX help page"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:362
+msgid "Image conversion"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:363
+msgid ""
+"You can create JPEG, PNG, WebP and, when supported by the server, AVIF "
+"output. A dimension left at zero is calculated from the original image. When "
+"both dimensions are entered, scale mode preserves the aspect ratio and fits "
+"the image within the target box."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:364
+msgid "Bulk processing and social media"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:365
+msgid ""
+"Up to 30 images can be converted in one request. The Social Media tab "
+"applies common post and cover sizes. Multiple downloadable results are "
+"prepared as a ZIP file; individual links are provided when ZIP support is "
+"unavailable."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:366
+msgid "Text to image"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:367
+msgid ""
+"Font family, weight, color, padding, line height, and horizontal and "
+"vertical alignment controls are available. GD with FreeType or Imagick is "
+"sufficient for processing."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:368
+msgid "Open ImageFileX frequently asked questions"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:371
+msgid ""
+"When reporting an issue, include your WordPress and PHP versions, the image "
+"libraries shown on the System Status screen, the source file format, and the "
+"settings you used."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:372
+msgid ""
+"The plugin does not send files or site data to ImageFileX unless you choose "
+"to open one of these links."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:373
+msgid "Open the ImageFileX contact page"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:381
+msgid "You do not have permission to manage these settings."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:387
+msgid "Language Settings"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:392
+msgid "Plugin language"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:395
+msgid "Use the WordPress language"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:396
+msgid "Turkish"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:397
+msgid "English"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:399
+msgid ""
+"This setting changes only OZD ImageFileX. Choose the WordPress language to "
+"follow the language selected for the current WordPress user or site."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:403
+msgid "Save Changes"
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:412
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:451
+msgid "No valid image was found for conversion."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:510
+msgid "The operation is complete."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:527
+msgid "The image was created."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-plugin.php:547
+msgid "You do not have permission to download this file."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-processor.php:20
+msgid "The source image could not be read."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-processor.php:23
+msgid "Each image can be up to 20 MB."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-processor.php:28
+msgid "The file is not a valid image."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-processor.php:31
+msgid "The source image exceeds the safe processing limit."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-processor.php:34
+msgid ""
+"Animated GIF files are not supported. Processing was stopped to avoid "
+"converting only the first frame."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-processor.php:85
+msgid "The target image cannot exceed 12 million pixels."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-processor.php:144
+msgid ""
+"The server does not have enough memory to convert the transparent image to "
+"JPEG. Reduce the image size or enable Imagick."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-storage.php:13
+msgid "The generated file could not be found."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-storage.php:108
+msgid "The download link is invalid or has expired."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-text-processor.php:35
+msgid ""
+"GD with FreeType or Imagick must be available on the server to create images "
+"from text."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-text-processor.php:64
+msgid "Text must be between 1 and 3,000 characters."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-text-processor.php:67
+msgid ""
+"Image dimensions must be between 320 and 2,048 pixels and cannot exceed "
+"4,194,304 pixels in total."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-text-processor.php:70
+msgid "Font size must be between 12 and 240 pixels."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-text-processor.php:73
+msgid "The padding value is not suitable for the image dimensions."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-text-processor.php:76
+msgid "Line height must be between 100% and 250%."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-text-processor.php:79
+msgid "An invalid output format was selected."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-text-processor.php:94
+msgid "One of the color values is invalid."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-text-processor.php:105
+msgid "The selected font file cannot be read."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-text-processor.php:129
+msgid "The image canvas could not be created."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-text-processor.php:145
+#: includes/class-ozdemag-imagefilex-text-processor.php:185
+msgid "A long word in the text does not fit within the selected width."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-text-processor.php:166
+msgid ""
+"The image file could not be created. The selected format might not be "
+"supported by the server."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-text-processor.php:209
+msgid "Imagick could not create the image file."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-text-processor.php:211
+msgid ""
+"The Imagick operation could not be completed. Check the server format "
+"support."
+msgstr ""
+
+#: includes/class-ozdemag-imagefilex-text-processor.php:219
+msgid ""
+"The text does not fit the image with the selected dimensions and font size."
+msgstr ""
