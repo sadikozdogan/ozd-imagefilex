@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: OZD ImageFileX 1.0.0\n"
-"Report-Msgid-Bugs-To: https://www.imagefilex.com/sayfa.php?sayfa=iletisim\n"
-"POT-Creation-Date: 2026-08-05 13:55+0300\n"
+"Project-Id-Version: OZD ImageFileX 1.2.0\n"
+"Report-Msgid-Bugs-To: https://www.imagefilex.com.tr/sayfa.php?sayfa=iletisim\n"
+"POT-Creation-Date: 2026-10-16 01:55+0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,597 +17,1198 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#. Plugin description.
-msgid "Image conversion, resizing, social media, and text-to-image tools for the WordPress Media Library."
-msgstr ""
-
-#: includes/class-ozdemag-imagefilex-plugin.php:95
-#: includes/class-ozdemag-imagefilex-plugin.php:96
-#: includes/class-ozdemag-imagefilex-plugin.php:188
+#: includes/class-plugin.php:137 includes/class-plugin.php:138
+#: includes/class-plugin.php:325
 msgid "OZD ImageFileX"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:130
+#: includes/class-library-tools.php:184 includes/class-plugin.php:193
 msgid "Choose images"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:131
+#: includes/class-plugin.php:194
 msgid "Use selected images"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:132
+#: includes/class-plugin.php:196
 #, php-format
 msgid "%d image selected."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:133
+#: includes/class-plugin.php:197
 msgid "Processing images…"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:134
+#: includes/class-plugin.php:198
 msgid "Creating image…"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:135
+#: includes/class-plugin.php:199
 msgid "The operation could not be completed."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:136
+#: includes/class-plugin.php:200
 msgid "The image could not be created."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:137
+#: includes/class-plugin.php:201
 msgid "Edit media item"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:138
+#: includes/class-plugin.php:202
 msgid "Download file"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:139
+#: includes/class-plugin.php:203
 msgid "Download ZIP file"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:140
+#: includes/class-plugin.php:204
 msgid "Error:"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:146
+#: includes/class-plugin.php:257
 msgid "Open tools"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:154
-#: includes/class-ozdemag-imagefilex-plugin.php:199
-#: includes/class-ozdemag-imagefilex-plugin.php:361
+#: includes/class-plugin.php:272 includes/class-plugin.php:338
+#: includes/class-plugin.php:551
 msgid "Documentation"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:155
-#: includes/class-ozdemag-imagefilex-plugin.php:200
-#: includes/class-ozdemag-imagefilex-plugin.php:370
+#: includes/class-plugin.php:273 includes/class-plugin.php:339
+#: includes/class-plugin.php:560
 msgid "Support"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:157
-#: includes/class-ozdemag-imagefilex-plugin.php:203
+#: includes/class-plugin.php:275 includes/class-plugin.php:342
 msgid "Settings"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:167
+#: includes/class-plugin.php:300
 msgid "Convert with OZD ImageFileX"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:175
+#: includes/class-plugin.php:311
 msgid "You do not have permission to access this page."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:189
+#: includes/class-plugin.php:326
 msgid "Use ImageFileX image tools with the WordPress Media Library."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:191
+#: includes/class-plugin.php:328
 msgid "OZD ImageFileX tools"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:194
-msgid "Convert Images"
-msgstr ""
-
-#: includes/class-ozdemag-imagefilex-plugin.php:195
+#: includes/class-plugin.php:334
 msgid "Social Media"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:196
+#: includes/class-plugin.php:335
 msgid "Text to Image"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:197
-#: includes/class-ozdemag-imagefilex-plugin.php:339
+#: includes/class-plugin.php:336 includes/class-plugin.php:520
 msgid "System Status"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:198
+#: includes/class-plugin.php:337
 msgid "Help"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:241
+#: includes/class-plugin.php:406
 msgid "Prepare for social media"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:241
-msgid "Convert images"
-msgstr ""
-
-#: includes/class-ozdemag-imagefilex-plugin.php:244
+#: includes/class-plugin.php:410
 msgid "Image source"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:245
+#: includes/class-plugin.php:411
 msgid "Select from Media Library"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:246
+#: includes/class-plugin.php:412
 msgid "Upload from computer"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:250
+#: includes/class-plugin.php:419
 msgid "Open Media Library"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:252
+#: includes/class-plugin.php:421
 msgid "1 image selected from the Media Library."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:252
+#: includes/class-plugin.php:421
 msgid "No image selected yet."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:256
+#: includes/class-plugin.php:425
 msgid "Images"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:258
+#: includes/class-plugin.php:427
 msgid "Up to 30 images per request; maximum 20 MB per file."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:262
+#: includes/class-plugin.php:434
 msgid "Preset size"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:264
+#: includes/class-plugin.php:436
 msgid "Instagram post — 1080×1080"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:265
+#: includes/class-plugin.php:437
 msgid "Instagram story/Reels — 1080×1920"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:266
+#: includes/class-plugin.php:438
 msgid "Instagram portrait post — 1080×1350"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:267
+#: includes/class-plugin.php:439
 msgid "Facebook post — 1200×630"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:268
+#: includes/class-plugin.php:440
 msgid "Facebook cover — 820×312"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:269
+#: includes/class-plugin.php:441
 msgid "Facebook event cover — 1200×628"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:270
+#: includes/class-plugin.php:442
 msgid "LinkedIn square post — 1200×1200"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:271
+#: includes/class-plugin.php:443
 msgid "LinkedIn post — 1200×627"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:272
+#: includes/class-plugin.php:444
 msgid "LinkedIn profile banner — 1584×396"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:277
-#: includes/class-ozdemag-imagefilex-plugin.php:310
+#: includes/class-plugin.php:449 includes/class-plugin.php:488
 msgid "Output format"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:278
-#: includes/class-ozdemag-imagefilex-plugin.php:298
+#: includes/class-plugin.php:450 includes/class-plugin.php:476
 msgid "Width"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:279
-#: includes/class-ozdemag-imagefilex-plugin.php:299
+#: includes/class-plugin.php:451 includes/class-plugin.php:477
 msgid "Height"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:280
+#: includes/class-plugin.php:453
 msgid "Quality"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:281
+#: includes/class-plugin.php:454
 msgid "Resize method"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:281
+#: includes/class-plugin.php:454
 msgid "Scale while preserving aspect ratio"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:281
+#: includes/class-plugin.php:454
 msgid "Crop to target dimensions"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:282
-#: includes/class-ozdemag-imagefilex-plugin.php:311
+#: includes/class-plugin.php:455 includes/class-plugin.php:489
 msgid "Result action"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:282
-#: includes/class-ozdemag-imagefilex-plugin.php:311
+#: includes/class-plugin.php:455 includes/class-plugin.php:489
 msgid "Save to Media Library"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:282
-#: includes/class-ozdemag-imagefilex-plugin.php:311
+#: includes/class-plugin.php:455 includes/class-plugin.php:489
 msgid "Download to computer"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:282
-#: includes/class-ozdemag-imagefilex-plugin.php:311
+#: includes/class-plugin.php:455 includes/class-plugin.php:489
 msgid "Save and download"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:284
+#: includes/class-plugin.php:459
 msgid "Start conversion"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:294
+#: includes/class-plugin.php:472
 msgid "Create image from text"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:296
+#: includes/class-plugin.php:474
 msgid "Text to display in the image"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:300
+#: includes/class-plugin.php:478
 msgid "Font family"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:301
+#: includes/class-plugin.php:479
 msgid "Font weight"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:301
+#: includes/class-plugin.php:479
 msgid "Regular"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:301
+#: includes/class-plugin.php:479
 msgid "Bold"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:302
+#: includes/class-plugin.php:480
 msgid "Font size"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:303
+#: includes/class-plugin.php:481
 msgid "Padding"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:304
+#: includes/class-plugin.php:482
 msgid "Line height (%)"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:305
+#: includes/class-plugin.php:483
 msgid "Output quality"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:306
+#: includes/class-plugin.php:484
 msgid "Horizontal alignment"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:306
+#: includes/class-plugin.php:484
 msgid "Left"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:306
-#: includes/class-ozdemag-imagefilex-plugin.php:307
+#: includes/class-plugin.php:484 includes/class-plugin.php:485
 msgid "Center"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:306
+#: includes/class-plugin.php:484
 msgid "Right"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:307
+#: includes/class-plugin.php:485
 msgid "Vertical alignment"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:307
+#: includes/class-plugin.php:485
 msgid "Top"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:307
+#: includes/class-plugin.php:485
 msgid "Bottom"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:308
+#: includes/class-plugin.php:486
 msgid "Background color"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:309
+#: includes/class-plugin.php:487
 msgid "Text color"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:313
+#: includes/class-plugin.php:491
 msgid "Create image"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:336
+#: includes/class-plugin.php:517
 msgid "Text-to-image engine"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:339
+#: includes/class-plugin.php:520
 msgid "Feature"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:339
+#: includes/class-plugin.php:520
 msgid "Status"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:340
+#: includes/class-plugin.php:524
 msgid "Available"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:340
+#: includes/class-plugin.php:524
 msgid "Unavailable"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:352
+#: includes/class-plugin.php:542
 msgid "OZD ImageFileX Help"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:354
+#: includes/class-plugin.php:544
 msgid ""
 "Select images from the Media Library or upload files from your computer."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:355
+#: includes/class-plugin.php:545
 msgid "Choose the output format, quality, and width and height when needed."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:356
+#: includes/class-plugin.php:546
 msgid ""
-"Choose whether to preserve the aspect ratio or crop to the target dimensions."
+"Choose whether to preserve the aspect ratio or crop to the target "
+"dimensions."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:357
+#: includes/class-plugin.php:547
 msgid "Save the result to the Media Library, download it, or do both."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:359
+#: includes/class-plugin.php:549
 msgid "Open the ImageFileX help page"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:362
+#: includes/class-plugin.php:552
 msgid "Image conversion"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:363
+#: includes/class-plugin.php:553
 msgid ""
 "You can create JPEG, PNG, WebP and, when supported by the server, AVIF "
-"output. A dimension left at zero is calculated from the original image. When "
-"both dimensions are entered, scale mode preserves the aspect ratio and fits "
-"the image within the target box."
+"output. A dimension left at zero is calculated from the original image. When"
+" both dimensions are entered, scale mode preserves the aspect ratio and fits"
+" the image within the target box."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:364
+#: includes/class-plugin.php:554
 msgid "Bulk processing and social media"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:365
-msgid ""
-"Up to 30 images can be converted in one request. The Social Media tab "
-"applies common post and cover sizes. Multiple downloadable results are "
-"prepared as a ZIP file; individual links are provided when ZIP support is "
-"unavailable."
-msgstr ""
-
-#: includes/class-ozdemag-imagefilex-plugin.php:366
+#: includes/class-plugin.php:556
 msgid "Text to image"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:367
+#: includes/class-plugin.php:557
 msgid ""
 "Font family, weight, color, padding, line height, and horizontal and "
 "vertical alignment controls are available. GD with FreeType or Imagick is "
 "sufficient for processing."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:368
+#: includes/class-plugin.php:558
 msgid "Open ImageFileX frequently asked questions"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:371
+#: includes/class-plugin.php:561
 msgid ""
 "When reporting an issue, include your WordPress and PHP versions, the image "
-"libraries shown on the System Status screen, the source file format, and the "
-"settings you used."
+"libraries shown on the System Status screen, the source file format, and the"
+" settings you used."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:372
+#: includes/class-plugin.php:562
 msgid ""
 "The plugin does not send files or site data to ImageFileX unless you choose "
 "to open one of these links."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:373
+#: includes/class-plugin.php:563
 msgid "Open the ImageFileX contact page"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:381
+#: includes/class-plugin.php:574
 msgid "You do not have permission to manage these settings."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:387
+#: includes/class-plugin.php:580
 msgid "Language Settings"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:392
+#: includes/class-plugin.php:585
 msgid "Plugin language"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:395
+#: includes/class-plugin.php:588
 msgid "Use the WordPress language"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:396
+#: includes/class-plugin.php:589
 msgid "Turkish"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:397
+#: includes/class-plugin.php:590
 msgid "English"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:399
+#: includes/class-plugin.php:592
 msgid ""
 "This setting changes only OZD ImageFileX. Choose the WordPress language to "
 "follow the language selected for the current WordPress user or site."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:403
+#: includes/class-plugin.php:596
 msgid "Save Changes"
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:412
+#: includes/class-library-tools.php:86 includes/class-plugin.php:608
 msgid "You do not have permission to perform this action."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:451
+#: includes/class-plugin.php:661
 msgid "No valid image was found for conversion."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:510
-msgid "The operation is complete."
-msgstr ""
-
-#: includes/class-ozdemag-imagefilex-plugin.php:527
+#: includes/class-plugin.php:782
 msgid "The image was created."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-plugin.php:547
+#: includes/class-storage.php:144 includes/class-plugin.php:806
 msgid "You do not have permission to download this file."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-processor.php:20
+#: includes/class-image-processor.php:36
 msgid "The source image could not be read."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-processor.php:23
+#: includes/class-image-processor.php:39
 msgid "Each image can be up to 20 MB."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-processor.php:28
+#: includes/class-image-processor.php:44
 msgid "The file is not a valid image."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-processor.php:31
+#: includes/class-image-processor.php:47
 msgid "The source image exceeds the safe processing limit."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-processor.php:34
+#: includes/class-image-processor.php:50
 msgid ""
 "Animated GIF files are not supported. Processing was stopped to avoid "
 "converting only the first frame."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-processor.php:85
+#: includes/class-image-processor.php:119
+#: includes/class-thumbnail-regenerator.php:133
 msgid "The target image cannot exceed 12 million pixels."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-processor.php:144
+#: includes/class-image-processor.php:337
 msgid ""
 "The server does not have enough memory to convert the transparent image to "
 "JPEG. Reduce the image size or enable Imagick."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-storage.php:13
+#: includes/class-storage.php:27
 msgid "The generated file could not be found."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-storage.php:108
+#: includes/class-storage.php:272
 msgid "The download link is invalid or has expired."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-text-processor.php:35
+#: includes/class-text-image-processor.php:40
 msgid ""
-"GD with FreeType or Imagick must be available on the server to create images "
-"from text."
+"GD with FreeType or Imagick must be available on the server to create images"
+" from text."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-text-processor.php:64
+#: includes/class-text-image-processor.php:69
 msgid "Text must be between 1 and 3,000 characters."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-text-processor.php:67
+#: includes/class-text-image-processor.php:72
 msgid ""
 "Image dimensions must be between 320 and 2,048 pixels and cannot exceed "
 "4,194,304 pixels in total."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-text-processor.php:70
+#: includes/class-text-image-processor.php:75
 msgid "Font size must be between 12 and 240 pixels."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-text-processor.php:73
+#: includes/class-text-image-processor.php:78
 msgid "The padding value is not suitable for the image dimensions."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-text-processor.php:76
+#: includes/class-text-image-processor.php:81
 msgid "Line height must be between 100% and 250%."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-text-processor.php:79
+#: includes/class-text-image-processor.php:84
 msgid "An invalid output format was selected."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-text-processor.php:94
+#: includes/class-text-image-processor.php:99
 msgid "One of the color values is invalid."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-text-processor.php:105
+#: includes/class-text-image-processor.php:116
 msgid "The selected font file cannot be read."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-text-processor.php:129
+#: includes/class-text-image-processor.php:146
 msgid "The image canvas could not be created."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-text-processor.php:145
-#: includes/class-ozdemag-imagefilex-text-processor.php:185
+#: includes/class-text-image-processor.php:162
+#: includes/class-text-image-processor.php:211
 msgid "A long word in the text does not fit within the selected width."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-text-processor.php:166
+#: includes/class-text-image-processor.php:186
 msgid ""
 "The image file could not be created. The selected format might not be "
 "supported by the server."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-text-processor.php:209
+#: includes/class-text-image-processor.php:238
 msgid "Imagick could not create the image file."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-text-processor.php:211
+#: includes/class-text-image-processor.php:240
 msgid ""
 "The Imagick operation could not be completed. Check the server format "
 "support."
 msgstr ""
 
-#: includes/class-ozdemag-imagefilex-text-processor.php:219
+#: includes/class-text-image-processor.php:255
 msgid ""
 "The text does not fit the image with the selected dimensions and font size."
+msgstr ""
+
+#: includes/class-plugin.php:449
+msgid "Keep source format"
+msgstr ""
+
+#: includes/class-plugin.php:452
+msgid "Compression mode"
+msgstr ""
+
+#: includes/class-plugin.php:452
+msgid "Standard conversion (existing behavior)"
+msgstr ""
+
+#: includes/class-plugin.php:452
+msgid "Lossy compression"
+msgstr ""
+
+#: includes/class-plugin.php:452
+msgid "Lossless compression"
+msgstr ""
+
+#: includes/class-plugin.php:457
+msgid ""
+"Lossy: JPEG, WebP, or AVIF; lower quality usually creates smaller files. "
+"Lossless: PNG or WebP; quality is ignored. Lossless WebP with GD requires "
+"PHP 8.1 or later. Compression preserves the processed pixels, not the "
+"original file bytes or metadata; resizing, cropping, orientation, and color "
+"conversion can change pixels. File size may increase."
+msgstr ""
+
+#: includes/class-plugin.php:458
+msgid ""
+"Set width or height to 0 to calculate it automatically. Leave both at 0 to "
+"keep the dimensions. Scale fits inside the requested dimensions without "
+"enlarging smaller images. Original files are never overwritten."
+msgstr ""
+
+#. translators: 1: Original file size, 2: Output file size, 3: Percentage
+#. change.
+#: includes/class-plugin.php:700
+#, php-format
+msgid "%1$s → %2$s (%3$s%% smaller)"
+msgstr ""
+
+#. translators: 1: Original file size, 2: Output file size, 3: Percentage
+#. change.
+#: includes/class-plugin.php:700
+#, php-format
+msgid "%1$s → %2$s (%3$s%% larger)"
+msgstr ""
+
+#: includes/class-image-processor.php:57
+msgid ""
+"Keeping the source format is supported for JPEG, PNG, WebP, and AVIF only."
+msgstr ""
+
+#: includes/class-image-processor.php:63
+msgid "Select a valid compression mode."
+msgstr ""
+
+#: includes/class-image-processor.php:66
+msgid ""
+"Lossless compression is available for PNG and WebP output only. JPEG and "
+"AVIF lossless encoding is not supported by this plugin."
+msgstr ""
+
+#: includes/class-image-processor.php:69
+msgid ""
+"PNG uses lossless compression. Select lossless mode or choose JPEG, WebP, or"
+" AVIF for lossy compression."
+msgstr ""
+
+#: includes/class-image-processor.php:189
+msgid ""
+"The server did not produce a lossless WebP image. Choose PNG or use lossy "
+"compression."
+msgstr ""
+
+msgid ""
+"Image conversion, optimization, lossy and lossless compression, resizing, "
+"social media, and text-to-image tools for the WordPress Media Library."
+msgstr ""
+
+#: includes/class-image-processor.php:256
+msgid ""
+"No compatible GD or Imagick encoder is available for the selected format and"
+" compression mode. Lossless WebP with GD requires PHP 8.1 or later. Some "
+"ImageMagick builds ignore lossy WebP quality and are excluded. Enable a "
+"compatible encoder or try another format or standard conversion."
+msgstr ""
+
+#: includes/class-plugin.php:206
+msgid "Reading the Media Library…"
+msgstr ""
+
+#. translators: %d: Total image count.
+#: includes/class-plugin.php:208
+#, php-format
+msgid ""
+"%d images. This preview shows 20 per page; processing includes the entire "
+"snapshot."
+msgstr ""
+
+#: includes/class-plugin.php:209
+msgid "Previous page"
+msgstr ""
+
+#: includes/class-plugin.php:210
+msgid "Next page"
+msgstr ""
+
+#: includes/class-plugin.php:211
+msgid "Image"
+msgstr ""
+
+#: includes/class-plugin.php:212
+msgid "Format"
+msgstr ""
+
+#: includes/class-plugin.php:213
+msgid "Result"
+msgstr ""
+
+#: includes/class-plugin.php:214
+msgid "Details and links"
+msgstr ""
+
+#: includes/class-plugin.php:215
+msgid "Batch progress"
+msgstr ""
+
+#: includes/class-plugin.php:216
+msgid "Pause after current image"
+msgstr ""
+
+#: includes/class-plugin.php:217
+msgid "Finishing the current image before pausing…"
+msgstr ""
+
+#: includes/class-plugin.php:218
+msgid "Unlock settings for a new job"
+msgstr ""
+
+#: includes/class-plugin.php:219
+msgid "Show failed images only"
+msgstr ""
+
+#. translators: 1: Processed count, 2: Total count, 3: Success count, 4:
+#. Failure count, 5: Percentage.
+#: includes/class-plugin.php:222
+#, php-format
+msgid "%1$d / %2$d processed (%5$d%%). Successful: %3$d. Failed: %4$d."
+msgstr ""
+
+#: includes/class-plugin.php:237
+msgid "Processing…"
+msgstr ""
+
+#: includes/class-plugin.php:238
+msgid "Paused."
+msgstr ""
+
+#: includes/class-plugin.php:239
+msgid "Resume remaining images"
+msgstr ""
+
+#: includes/class-plugin.php:240
+msgid "Successful"
+msgstr ""
+
+#: includes/class-plugin.php:241
+msgid "Failed"
+msgstr ""
+
+#: includes/class-plugin.php:242
+msgid "Choose at least one Media Library image."
+msgstr ""
+
+#: includes/class-plugin.php:243
+msgid "Select at least one registered image size."
+msgstr ""
+
+#: includes/class-plugin.php:244
+msgid ""
+"The server response could not be confirmed. This image may have been "
+"partially processed. Check its result before retrying; no automatic retry "
+"was made."
+msgstr ""
+
+#: includes/class-library-tools.php:174 includes/class-plugin.php:333
+msgid "Regenerate Image Sizes"
+msgstr ""
+
+#: includes/class-library-tools.php:181 includes/class-plugin.php:414
+msgid "Entire Media Library (no total image limit)"
+msgstr ""
+
+#: includes/class-plugin.php:431
+msgid ""
+"Media Library selections have no total image limit. Up to 30 selected images"
+" use the existing request and ZIP workflow; larger selections and the entire"
+" library use sequential requests with per-image results. Conversion creates "
+"new copies; existing page URLs are not replaced."
+msgstr ""
+
+#: includes/class-thumbnail-regenerator.php:29
+#: includes/class-library-tools.php:118
+msgid "You do not have permission to edit this image."
+msgstr ""
+
+#: includes/class-thumbnail-regenerator.php:32
+msgid "Select a valid image and regeneration mode."
+msgstr ""
+
+#: includes/class-thumbnail-regenerator.php:39
+msgid ""
+"A readable local source image inside the uploads directory is required."
+msgstr ""
+
+#: includes/class-thumbnail-regenerator.php:46
+msgid ""
+"The source is invalid or exceeds the processing limits (20 MB, 8192 pixels "
+"per side, 40 million pixels)."
+msgstr ""
+
+#: includes/class-thumbnail-regenerator.php:49
+msgid "GIF and SVG thumbnail regeneration is not supported by this tool."
+msgstr ""
+
+#: includes/class-thumbnail-regenerator.php:66
+msgid ""
+"No selected image size is currently registered and enabled for this "
+"attachment."
+msgstr ""
+
+#: includes/class-thumbnail-regenerator.php:88
+msgid "The new thumbnail metadata could not be saved."
+msgstr ""
+
+#: includes/class-thumbnail-regenerator.php:95
+msgid "The server could not generate this image size."
+msgstr ""
+
+#. translators: 1: Created count, 2: Skipped count.
+#: includes/class-thumbnail-regenerator.php:100
+#, php-format
+msgid "Created: %1$d. Skipped: %2$d."
+msgstr ""
+
+#: includes/class-thumbnail-regenerator.php:159
+msgid "The new thumbnail could not be verified."
+msgstr ""
+
+#: includes/class-library-tools.php:36
+msgid "Only administrators can list and process the entire Media Library."
+msgstr ""
+
+#: includes/class-library-tools.php:44 includes/class-library-tools.php:52
+#: includes/class-library-tools.php:58
+msgid "The Media Library could not be read. No batch was started."
+msgstr ""
+
+#: includes/class-library-tools.php:131
+msgid ""
+"This image is being regenerated by another request. Try it again later."
+msgstr ""
+
+#: includes/class-library-tools.php:137
+msgid ""
+"The server could not regenerate this image. Check the server error log."
+msgstr ""
+
+#: includes/class-library-tools.php:175
+msgid ""
+"Rebuild the sizes registered by WordPress, the active theme, and plugins for"
+" existing Media Library images. Original files and attachment IDs are "
+"preserved. Old thumbnail files are not deleted."
+msgstr ""
+
+#: includes/class-library-tools.php:178
+msgid "Images to process"
+msgstr ""
+
+#: includes/class-library-tools.php:179
+msgid "Selected Media Library images"
+msgstr ""
+
+#: includes/class-library-tools.php:187
+msgid "Regeneration mode"
+msgstr ""
+
+#: includes/class-library-tools.php:188
+msgid "Create missing or incorrectly sized thumbnails only"
+msgstr ""
+
+#: includes/class-library-tools.php:188
+msgid "Regenerate all selected sizes"
+msgstr ""
+
+#: includes/class-library-tools.php:190
+msgid "Registered image sizes"
+msgstr ""
+
+#: includes/class-library-tools.php:192
+msgid "Crop"
+msgstr ""
+
+#: includes/class-library-tools.php:192
+msgid "Proportional"
+msgstr ""
+
+#: includes/class-library-tools.php:195
+msgid ""
+"Smaller source images are not enlarged. A dimension of 0 means proportional "
+"sizing. If crop rules changed without changing dimensions, choose "
+"regeneration of all selected sizes. CSS-only theme dimensions cannot be "
+"detected automatically."
+msgstr ""
+
+#: includes/class-library-tools.php:196
+msgid "Start regeneration"
+msgstr ""
+
+#: includes/class-plugin.php:220
+msgid ""
+"Keep this page open. Images are processed sequentially with no total library"
+" limit. Pause and resume work on this page; reloading or leaving the page "
+"loses the queue. New output copies are excluded from the current snapshot. "
+"When downloading, successful images are also collected in a ZIP in small "
+"batches. Download the ZIP before returning to the initial screen."
+msgstr ""
+
+#: includes/class-plugin.php:225
+msgid "Return to ImageFileX"
+msgstr ""
+
+#: includes/class-plugin.php:229
+msgid "Prepare ZIP download"
+msgstr ""
+
+#: includes/class-plugin.php:230
+msgid "Preparing the ZIP. Keep this page open…"
+msgstr ""
+
+#: includes/class-plugin.php:231
+msgid ""
+"The ZIP contains the successfully converted images. Download links expire "
+"after 30 minutes. Returning clears this result screen."
+msgstr ""
+
+#: includes/class-storage.php:146 includes/class-plugin.php:232
+#: includes/class-plugin.php:758
+msgid ""
+"The ZIP could not be prepared. Individual download links remain available. "
+"Try preparing the ZIP again before the links expire."
+msgstr ""
+
+#: includes/class-plugin.php:555
+msgid ""
+"Direct uploads and selections of up to 30 images use the existing request "
+"and ZIP workflow. Larger Media Library selections and the entire library are"
+" processed sequentially without a total image limit, with per-image "
+"downloads and a combined ZIP of successful outputs. Use Regenerate Image "
+"Sizes to rebuild registered WordPress and theme sizes for existing "
+"attachments."
+msgstr ""
+
+#: includes/class-image-processor.php:177
+msgid ""
+"The image encoder produced an empty or missing output. Check the server "
+"image encoder and temporary-directory permissions. No result was kept."
+msgstr ""
+
+#: includes/class-image-processor.php:179
+msgid ""
+"The generated file could not be read as an image. Check the server image "
+"encoder. No result was kept."
+msgstr ""
+
+#: includes/class-image-processor.php:182
+#, php-format
+msgid ""
+"The encoder returned %2$s instead of the requested %1$s. No result was kept."
+msgstr ""
+
+#: includes/class-image-processor.php:254
+msgid ""
+"No available image editor supports the requested output format. Enable WebP "
+"support in GD or Imagick, or choose another format."
+msgstr ""
+
+#: includes/class-plugin.php:226
+msgid "Continue with individual downloads"
+msgstr ""
+
+#: includes/class-plugin.php:227
+msgid ""
+"ZIP creation was skipped. Use the individual download links; they expire 30 "
+"minutes after each image is converted."
+msgstr ""
+
+#: includes/class-plugin.php:228
+msgid ""
+"Conversion is paused to protect pending downloads. Retry preparing the ZIP, "
+"then resume, or continue with individual downloads."
+msgstr ""
+
+#: includes/class-plugin.php:223 includes/class-plugin.php:750
+msgid "Batch image conversion is complete."
+msgstr ""
+
+#: includes/class-plugin.php:224 includes/class-plugin.php:750
+msgid ""
+"Batch image conversion finished with errors. Review the failed images and "
+"their reasons below."
+msgstr ""
+
+#: includes/class-plugin.php:233 includes/class-plugin.php:748
+msgid "Image conversion is complete."
+msgstr ""
+
+#: includes/class-plugin.php:234 includes/class-plugin.php:748
+msgid "Image conversion failed. Review the error below."
+msgstr ""
+
+#: includes/class-plugin.php:235
+msgid "Image size regeneration is complete."
+msgstr ""
+
+#: includes/class-plugin.php:236
+msgid ""
+"Image size regeneration finished with errors. Review the details below."
+msgstr ""
+
+#: includes/class-plugin.php:331
+msgid "Single Image Conversion"
+msgstr ""
+
+#: includes/class-plugin.php:332
+msgid "Bulk Image Conversion"
+msgstr ""
+
+#: includes/class-plugin.php:406
+msgid "Convert multiple images"
+msgstr ""
+
+#: includes/class-plugin.php:406
+msgid "Convert one image"
+msgstr ""
+
+#: includes/class-plugin.php:427
+msgid ""
+"Choose one image, up to 20 MB. Use Bulk Image Conversion for multiple files."
+msgstr ""
+
+#: includes/class-plugin.php:431
+msgid ""
+"Select one image from the Media Library or upload one file. Conversion "
+"creates a new copy and preserves the original."
+msgstr ""
+
+#: includes/class-plugin.php:657
+msgid ""
+"Choose exactly one image, or use Bulk Image Conversion for multiple images."
+msgstr ""
+
+#: includes/class-plugin.php:540
+msgid ""
+"Use Single Image Conversion for one file and Bulk Image Conversion for "
+"multiple files or the entire Media Library. Other tools, documentation, and "
+"support have their own tabs above."
+msgstr ""
+
+#: includes/class-plugin.php:189
+msgid "Loading tab…"
+msgstr ""
+
+#: includes/class-plugin.php:190
+msgid ""
+"The tab could not be loaded. Your current tool is unchanged. Select the tab "
+"to try again."
+msgstr ""
+
+#~ msgid "Convert Images"
+#~ msgstr ""
+
+#~ msgid "Convert images"
+#~ msgstr ""
+
+#~ msgid "The operation is complete."
+#~ msgstr ""
+
+#~ msgid "The batch is complete."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The batch is complete. Some images failed. Review the failed images and "
+#~ "their reasons below."
+#~ msgstr ""
+
+#~ msgid "The encoded image could not be verified. No result was kept."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Keep this page open. Images are processed sequentially with no total library"
+#~ " limit. Pause and resume work on this page; reloading or leaving the page "
+#~ "loses the queue. New output copies are excluded from the current snapshot. "
+#~ "Downloads in this sequential mode are individual files, not one library-wide"
+#~ " ZIP."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Direct uploads and selections of up to 30 images use the existing request "
+#~ "and ZIP workflow. Larger Media Library selections and the entire library are"
+#~ " processed sequentially without a total image limit, with per-image "
+#~ "downloads. Use Regenerate Image Sizes to rebuild registered WordPress and "
+#~ "theme sizes for existing attachments."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Up to 30 images can be converted in one request. The Social Media tab "
+#~ "applies common post and cover sizes. Multiple downloadable results are "
+#~ "prepared as a ZIP file; individual links are provided when ZIP support is "
+#~ "unavailable."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "No compatible GD or Imagick editor is available for this compression mode. "
+#~ "Lossless WebP with GD requires PHP 8.1 or later. Try PNG or standard "
+#~ "conversion."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Image conversion, resizing, social media, and text-to-image tools for the "
+#~ "WordPress Media Library."
+#~ msgstr ""
+
+#: includes/class-temporary-files.php
+msgid "A private temporary directory outside the web root is required. Ask your hosting provider to configure a writable system temporary directory."
+msgstr ""
+
+msgid "PDF to Image"
+msgstr ""
+
+msgid "Opening the PDF…"
+msgstr ""
+
+msgid "Converting page %1$d of %2$d…"
+msgstr ""
+
+msgid "Download page %1$d (%2$d × %3$d pixels)"
+msgstr ""
+
+msgid "Conversion complete: %1$d page images are ready."
+msgstr ""
+
+msgid "Select a PDF file no larger than 32 MB."
+msgstr ""
+
+msgid "This file does not appear to be a PDF."
+msgstr ""
+
+msgid "The PDF tool requires its assets to be served from this WordPress site."
+msgstr ""
+
+msgid "Use a PDF with 1 to 25 pages."
+msgstr ""
+
+msgid "A page could not be rendered at the selected size."
+msgstr ""
+
+msgid "Output exceeds 64 MB. Try JPEG or a smaller size."
+msgstr ""
+
+msgid "Password-protected PDFs are not supported. Use an unlocked copy."
+msgstr ""
+
+msgid "PDF conversion cancelled."
+msgstr ""
+
+msgid "This PDF could not be converted. Try a readable PDF and a current browser."
+msgstr ""
+
+msgid "Download all pages as ZIP"
+msgstr ""
+
+msgid "ZIP archive is ready."
+msgstr ""
+
+msgid "The ZIP could not be generated. Download each page separately."
+msgstr ""
+
+msgid "Files are processed in your browser and are not uploaded. Use one PDF up to 32 MB and 25 pages. The combined images may not exceed 64 MB."
+msgstr ""
+
+msgid "PDF conversion requires JavaScript."
+msgstr ""
+
+msgid "PDF file"
+msgstr ""
+
+msgid "Long edge in pixels"
+msgstr ""
+
+msgid "Convert PDF to images"
+msgstr ""
+
+msgid "Cancel PDF conversion"
+msgstr ""
+
+msgid "PDF page downloads"
+msgstr ""
+
+msgid "Select a local PDF, choose PNG or JPEG and a long edge. Download pages in order or together as a ZIP. The PDF is not uploaded or saved to the Media Library."
+msgstr ""
+
+msgid "The plugin does not send your files to ImageFileX. The external help site receives an ordinary browser request only when you open a link."
+msgstr ""
+
+msgid "WordPress.org support forum"
+msgstr ""
+
+msgid "Select up to 30 images per request. Split larger uploads."
+msgstr ""
+
+msgid "The server did not receive all selected images. Split the upload into smaller groups and try again."
+msgstr ""
+
+msgid "You can create JPEG, PNG, WebP and, when supported by the server, AVIF output. A dimension left at zero is calculated from the original image. When both dimensions are entered, scale mode fits within the target without enlarging. Crop mode fills the exact size from the center and may enlarge a small source."
+msgstr ""
+
+msgid "No available image editor supports the requested output format. Enable the appropriate encoder in GD or Imagick, or choose another format."
+msgstr ""
+
+msgid "The encoder did not produce the selected crop size. No result was kept."
 msgstr ""

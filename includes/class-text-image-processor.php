@@ -28,7 +28,7 @@ final class Text_Image_Processor {
 			return $config;
 		}
 
-		if ( $this->gd_available() ) {
+		if ( $this->gd_available() && $this->gd_supports_format( $config['format'] ) ) {
 			return $this->process_with_gd( $config );
 		}
 		if ( $this->imagick_available() ) {
@@ -158,12 +158,16 @@ final class Text_Image_Processor {
 		};
 		$lines   = $this->wrap_text( $config['text'], $measure, $config['width'] - ( $config['padding'] * 2 ) );
 		if ( ! $this->lines_fit( $lines, $measure, $config['width'] - ( $config['padding'] * 2 ) ) ) {
-			imagedestroy( $image );
+			if ( PHP_VERSION_ID < 80000 ) {
+				imagedestroy( $image );
+			}
 			return new \WP_Error( 'ozdemag_imagefilex_text_width_overflow', __( 'A long word in the text does not fit within the selected width.', 'ozd-imagefilex' ) );
 		}
 		$layout = $this->layout( $config, $lines );
 		if ( is_wp_error( $layout ) ) {
-			imagedestroy( $image );
+			if ( PHP_VERSION_ID < 80000 ) {
+				imagedestroy( $image );
+			}
 			return $layout;
 		}
 
@@ -175,11 +179,23 @@ final class Text_Image_Processor {
 
 		$path = $this->destination_path( $config['format'], $config['output_action'] );
 		if ( is_wp_error( $path ) ) {
-			imagedestroy( $image );
+			if ( PHP_VERSION_ID < 80000 ) {
+				imagedestroy( $image );
+			}
 			return $path;
 		}
-		$written = $this->write_gd( $image, $path, $config );
-		imagedestroy( $image );
+		try {
+			$written = $this->write_gd( $image, $path, $config );
+		} catch ( \Throwable $exception ) {
+			$written = false;
+		} finally {
+			if ( PHP_VERSION_ID < 80000 ) {
+				imagedestroy( $image );
+			}
+		}
+		if ( ! $written && is_file( $path ) ) {
+			wp_delete_file( $path );
+		}
 		return $written ? array(
 			'path'    => $path,
 			'backend' => 'GD',
@@ -232,11 +248,17 @@ final class Text_Image_Processor {
 			$image->stripImage();
 			$written = $image->writeImage( $path );
 			$image->clear();
+			if ( ! $written && is_file( $path ) ) {
+				wp_delete_file( $path );
+			}
 			return $written ? array(
 				'path'    => $path,
 				'backend' => 'Imagick',
 			) : new \WP_Error( 'ozdemag_imagefilex_write_failed', __( 'Imagick could not create the image file.', 'ozd-imagefilex' ) );
 		} catch ( \Throwable $exception ) {
+			if ( isset( $path ) && is_string( $path ) && is_file( $path ) ) {
+				wp_delete_file( $path );
+			}
 			return new \WP_Error( 'ozdemag_imagefilex_imagick_failed', __( 'The Imagick operation could not be completed. Check the server format support.', 'ozd-imagefilex' ) );
 		}
 	}
@@ -365,9 +387,7 @@ final class Text_Image_Processor {
 	 */
 	private function destination_path( string $format, string $output_action ) {
 		if ( 'download' === $output_action ) {
-			$directory = get_temp_dir();
-			$filename  = wp_unique_filename( $directory, 'ozdemag-imagefilex-metinden-gorsel.' . $format );
-			return trailingslashit( $directory ) . $filename;
+			return Temporary_Files::create( $format );
 		}
 		$uploads = wp_upload_dir();
 		if ( ! empty( $uploads['error'] ) ) {
@@ -375,6 +395,26 @@ final class Text_Image_Processor {
 		}
 		$filename = wp_unique_filename( $uploads['path'], 'metinden-gorsel-imagefilex.' . $format );
 		return trailingslashit( $uploads['path'] ) . $filename;
+	}
+
+	/**
+	 * Check the requested codec before choosing GD over Imagick.
+	 *
+	 * @param string $format Requested output format.
+	 * @return bool
+	 */
+	private function gd_supports_format( string $format ): bool {
+		$encoders = array(
+			'png'  => array( 'imagepng', 'PNG Support' ),
+			'jpg'  => array( 'imagejpeg', 'JPEG Support' ),
+			'webp' => array( 'imagewebp', 'WebP Support' ),
+			'avif' => array( 'imageavif', 'AVIF Support' ),
+		);
+		if ( ! isset( $encoders[ $format ] ) || ! function_exists( $encoders[ $format ][0] ) ) {
+			return false;
+		}
+		$info = gd_info();
+		return ! empty( $info[ $encoders[ $format ][1] ] );
 	}
 
 	/**

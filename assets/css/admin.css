@@ -53,3 +53,86 @@
 @media (max-width: 782px) {
 	.ozdemag-grid { grid-template-columns: 1fr; }
 }
+
+.ozdemag-table-wrap { overflow-x: auto; margin: 12px 0; }
+.ozdemag-table-wrap td { overflow-wrap: anywhere; }
+.ozdemag-result progress { width: 100%; max-width: 640px; }
+.ozdemag-library-preview { margin: 16px 0; }
+
+.ozdemag-batch-counts { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; padding: 14px; border: 1px solid #8c8f94; background: #fff; font-size: 16px; font-weight: 600; }
+.ozdemag-batch-counts strong { padding: 6px 12px; border: 1px solid currentColor; border-radius: 3px; }
+.ozdemag-batch-counts strong:first-child { color: #005a30; }
+.ozdemag-batch-counts strong:last-child { color: #8a2424; }
+
+/* Connected folder-style tabs. All tools share one horizontally scrollable strip. */
+.ozdemag-imagefilex-wrap .nav-tab-wrapper {
+ display: flex;
+ flex-wrap: nowrap;
+ align-items: flex-end;
+ gap: 4px;
+ margin: 20px 0 0;
+ padding: 8px 4px 0;
+ border: 0;
+ background: linear-gradient(to top, #8c8f94 1px, transparent 1px);
+ overflow-x: auto;
+ overflow-y: hidden;
+ scroll-padding-inline: 4px;
+ scrollbar-width: thin;
+}
+.ozdemag-imagefilex-wrap .nav-tab {
+ position: relative;
+ flex: 0 0 auto;
+ float: none;
+ margin: 0;
+ padding: 9px 15px;
+ border: 1px solid #8c8f94;
+ border-radius: 6px 6px 0 0;
+ background: #e9edf2;
+ color: #2c3338;
+ white-space: nowrap;
+ text-decoration: none;
+ font-weight: 500;
+ box-shadow: none;
+}
+.ozdemag-imagefilex-wrap .nav-tab:hover {
+ background: #f6f7f7;
+ color: #135e96;
+}
+.ozdemag-imagefilex-wrap .nav-tab-active,
+.ozdemag-imagefilex-wrap .nav-tab[aria-selected="true"] {
+ padding-top: 11px;
+ border-top: 3px solid #2271b1;
+ border-bottom-color: #fff;
+ background: #fff;
+ color: #1d2327;
+ font-weight: 700;
+}
+.ozdemag-imagefilex-wrap .nav-tab-active:hover { background: #fff; color: #135e96; }
+.ozdemag-imagefilex-wrap .nav-tab:focus-visible {
+ outline: 2px solid #135e96;
+ outline-offset: -4px;
+ box-shadow: none;
+}
+.ozdemag-imagefilex-wrap [role="tabpanel"] > .ozdemag-card {
+ margin-top: 0;
+ border-color: #8c8f94;
+ border-top: 0;
+ border-radius: 0 0 6px 6px;
+}
+@media (max-width: 782px) {
+ .ozdemag-imagefilex-wrap .nav-tab { padding-inline: 12px; }
+ .ozdemag-imagefilex-wrap [role="tabpanel"] > .ozdemag-card { padding: 16px; }
+}
+
+.ozdemag-imagefilex-wrap [role="tabpanel"]:focus-visible { outline: 2px solid #2271b1; outline-offset: 4px; }
+.ozdemag-imagefilex-wrap [role="tablist"][aria-busy="true"] { opacity: 0.75; }
+
+/* Preserve the existing layout while making keyboard results visible. */
+.ozdemag-imagefilex-wrap .ozdemag-result:focus-visible,
+.ozdemag-imagefilex-wrap .ozdemag-library-preview:focus-visible {
+	outline: 2px solid #135e96;
+	outline-offset: 3px;
+}
+#ozdemag-pdf-pages { margin-inline-start: 1.5em; }
+#ozdemag-pdf-pages li { margin-block: 0.5em; }
+#ozdemag-pdf-status:not(:empty) { font-weight: 600; }

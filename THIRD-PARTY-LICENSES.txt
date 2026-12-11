@@ -18,3 +18,22 @@ Distributed under the Bitstream Vera Fonts license.
 Source and license: https://dejavu-fonts.github.io/License.html
 
 The fonts are bundled locally. They are not downloaded from a third-party service while the plugin is running.
+
+Bundled PDF renderer and ZIP writer
+==================================
+
+PDF.js / pdfjs-dist 6.5.438
+Copyright Mozilla Foundation and contributors.
+License: Apache License, Version 2.0; see assets/vendor/pdfjs/LICENSE.
+Upstream editable source and build instructions: https://github.com/mozilla/pdf.js/tree/v6.5.438
+Official package: https://www.npmjs.com/package/pdfjs-dist/v/6.5.438
+The upstream PDF and worker modules are bundled without code changes; their filenames end in .js for servers that do not map .mjs. Standard fonts, CMaps, ICC profiles and WebAssembly are copied from the same version, with their upstream notices. Viewer scripting modules are not included.
+
+fflate 0.8.4
+Copyright Arjun Barrett and contributors.
+License: MIT; see assets/vendor/fflate/LICENSE.
+Upstream editable source and build instructions: https://github.com/101arrowz/fflate
+Official package: https://www.npmjs.com/package/fflate/v/0.8.4
+The original browser ES module is supplied as fflate.module.js.
+
+These dependencies are shipped with the plugin, not fetched from a CDN. The PDF is rendered in the browser and is not sent to WordPress or ImageFileX. For the combined distribution, the plugin's existing GPL-2.0-or-later grant is exercised under GPLv3 (see LICENSE-GPL-3.txt); the independent component licenses and notices remain in force.

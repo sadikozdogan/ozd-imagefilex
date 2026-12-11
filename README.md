@@ -4,14 +4,16 @@
 
 OZD ImageFileX is a privacy-friendly image conversion and text-to-image plugin for the WordPress administration area. It processes images locally on the WordPress server and works with files selected from the Media Library or uploaded directly from a computer.
 
-The plugin is also available from the [official WordPress.org plugin directory](https://wordpress.org/plugins/ozd-imagefilex/). If you prefer to use ImageFileX without installing WordPress, visit the [ImageFileX web application](https://www.imagefilex.com/).
+The plugin is also available from the [official WordPress.org plugin directory](https://wordpress.org/plugins/ozd-imagefilex/). If you prefer to use ImageFileX without installing WordPress, visit the [ImageFileX web application](https://www.imagefilex.com.tr/).
 
 ## Features
 
 - Convert images to JPEG, PNG, WebP, or AVIF when the server supports the selected format.
 - Select images from the WordPress Media Library or upload them from your computer.
 - Resize images while preserving their aspect ratio or crop them to exact dimensions.
-- Process up to 30 images in a single request.
+- Process up to 30 images in one upload request, or convert the entire Media Library in batches.
+- Regenerate registered image sizes for existing Media Library attachments.
+- Convert local PDF pages to PNG or JPEG in the browser and download them individually or as a ZIP.
 - Save generated images to the Media Library, download them, or do both.
 - Download multiple results in a ZIP archive when ZipArchive is available.
 - Prepare images with Instagram, Facebook, and LinkedIn size presets.
@@ -41,15 +43,15 @@ OZD ImageFileX does not provide a shortcode or a public-facing upload form. Its 
 
 ### GitHub ZIP
 
-1. Download the repository as a ZIP file.
-2. Make sure the plugin directory inside the archive is named `ozd-imagefilex`.
+1. Download and extract the repository ZIP.
+2. Name the extracted plugin folder `ozd-imagefilex` and compress that folder into a new ZIP.
 3. Open **Plugins > Add New > Upload Plugin** in WordPress.
-4. Upload the ZIP file, install it, and activate the plugin.
+4. Upload the new ZIP, install it, and activate the plugin.
 5. Review **OZD ImageFileX > System Status** before using WebP, AVIF, ZIP, or text-to-image features.
 
 ## Privacy and security
 
-Image and text processing takes place on the WordPress server. The plugin does not require an external API, track users, or transmit processed images, entered text, site information, or usage data to ImageFileX or another external service.
+Image and text processing takes place on the WordPress server. PDF rendering and ZIP creation take place in the browser. The plugin does not require an external API, track users, or transmit processed images, entered text, site information, or usage data to ImageFileX or another external service.
 
 Administrative actions use WordPress capability checks and nonce verification. Temporary download links are random, user-bound, single-use links that expire automatically. Processing limits are applied to file size, image dimensions, pixel count, and batch size.
 
@@ -62,18 +64,18 @@ English is the source language and a Turkish translation is bundled. Additional 
 ## Documentation and support
 
 - [WordPress.org plugin page](https://wordpress.org/plugins/ozd-imagefilex/)
-- [ImageFileX web application](https://www.imagefilex.com/)
-- [Help](https://www.imagefilex.com/sayfa.php?sayfa=yardim)
-- [Frequently asked questions](https://www.imagefilex.com/sayfa.php?sayfa=sss)
-- [Contact](https://www.imagefilex.com/sayfa.php?sayfa=iletisim)
+- [ImageFileX web application](https://www.imagefilex.com.tr/)
+- [Help](https://www.imagefilex.com.tr/sayfa.php?sayfa=yardim)
+- [Frequently asked questions](https://www.imagefilex.com.tr/sayfa.php?sayfa=sss)
+- [Contact](https://www.imagefilex.com.tr/sayfa.php?sayfa=iletisim)
 - [WordPress.org support forum](https://wordpress.org/support/plugin/ozd-imagefilex/)
 
 For reproducible bug reports and security disclosures, see [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
 ## License
 
-OZD ImageFileX is licensed under the GNU General Public License v2.0 or later. See [LICENSE](LICENSE).
+The combined OZD ImageFileX distribution uses [GPLv3 or later](LICENSE-GPL-3.txt). The plugin code retains its [GPLv2 or later grant](LICENSE).
 
-Bundled font attribution and licensing information is documented in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
+Bundled dependencies, fonts, and their licenses are documented in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
 
 Copyright (c) Sadık Özdoğan.
