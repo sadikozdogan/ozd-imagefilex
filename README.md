@@ -64,6 +64,7 @@ English is the source language and a Turkish translation is bundled. Additional 
 ## Documentation and support
 
 - [WordPress.org plugin page](https://wordpress.org/plugins/ozd-imagefilex/)
+- [WordPress.org developer profile](https://profiles.wordpress.org/sadikozdogan/)
 - [ImageFileX web application](https://www.imagefilex.com.tr/)
 - [Help](https://www.imagefilex.com.tr/sayfa.php?sayfa=yardim)
 - [Frequently asked questions](https://www.imagefilex.com.tr/sayfa.php?sayfa=sss)

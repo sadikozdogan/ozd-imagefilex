@@ -64,6 +64,7 @@ Kaynak dil İngilizcedir ve pakette Türkçe çeviri bulunur. Yeni çeviriler [W
 ## Belgeler ve destek
 
 - [WordPress.org eklenti sayfası](https://wordpress.org/plugins/ozd-imagefilex/)
+- [WordPress.org geliştirici profili](https://profiles.wordpress.org/sadikozdogan/)
 - [ImageFileX web uygulaması](https://www.imagefilex.com.tr/)
 - [Yardım](https://www.imagefilex.com.tr/sayfa.php?sayfa=yardim)
 - [Sık sorulan sorular](https://www.imagefilex.com.tr/sayfa.php?sayfa=sss)
